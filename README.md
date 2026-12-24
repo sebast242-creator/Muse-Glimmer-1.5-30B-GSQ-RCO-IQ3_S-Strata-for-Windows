@@ -43,7 +43,7 @@ ISTA-DASLab reports the following scores for the original IQ3_S quantization at 
 
 ## Credits and documentation
 
-- [ShaetherLm](https://github.com/sebast242-creator/ShaetherLm) · [Hugging Face Space](https://huggingface.co/spaces/sebast242/ShaetherLm)
+- [ShaetherLm](https://github.com/sebast242-creator/ShaetherLm) · [Hugging Face Space](https://huggingface.co/spaces/sebast242/ShaetherLm) · [Glimmer kit card](https://huggingface.co/sebast242/Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3-S-STRATA)
 - [Model by Meta](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · [Quantization by ISTA-DASLab](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF)
 - [Strata 0.2.41](https://github.com/Niko1221/Strata/releases/tag/v0.2.41)
 
