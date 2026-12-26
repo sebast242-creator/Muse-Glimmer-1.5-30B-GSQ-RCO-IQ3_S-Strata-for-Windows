@@ -6,7 +6,7 @@ Run Meta's original Muse-Glimmer 1.5 30B in ShaetherLm with the GSQ-RCO IQ3_S qu
 
 > This is a deployment kit, not a new model or a fine-tune. The original weights are downloaded from their upstream repository. No model weights are hosted here.
 
-[**Discover ShaetherLm and get the Windows kit v1.0**](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.3) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_S_Windows_Kit_v1.0.zip.sha)
+[**Discover ShaetherLm and get the Windows kit v1.0**](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.7.0/ShaetherLm_Strata_Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_S_Windows_Kit_v1.0.zip.sha)
 
 ## Model and runtime
 
@@ -32,7 +32,7 @@ ISTA-DASLab reports the following scores for the original IQ3_S quantization at 
 
 ## Install
 
-1. Download the kit from the [ShaetherLm release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.3) and extract it to a writable SSD folder.
+1. Download the kit from the [ShaetherLm 1.7.0 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0) and extract it to a writable SSD folder.
 2. Run `INSTALL.cmd`. The installer retrieves the pinned runtime and the original model and draft files.
 3. Run `START.cmd`, then connect ShaetherLm through its OpenAI-compatible API settings. Use a single local server at a time if GPU memory is limited.
 
